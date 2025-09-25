@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 228, 192);
+}
+img {
+    justify-content: center;
+    border-radius: 250px;
+    border: 2px solid black;
+    display: flex;
+    border-color: black;
+    width: 150px;
+    height: 25vh;
+    align-content: center;
+}
+h1 {
+    font-weight: bold;
+
+}
+hr {
+     border-bottom: 1px solid rgb(0, 238, 255);
+    width: 1000px;
+    justify-content: last baseline;
+    line-break: auto;
+}
+h2 {
+    color: rgb(228, 130, 18);
+    font-weight: bold;
+    margin-left: 200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+p {
+    font-size: 18px;
+    margin-left: 205px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: lighter;
+    text-shadow: 2px 4px 2px whitesmoke;
+}

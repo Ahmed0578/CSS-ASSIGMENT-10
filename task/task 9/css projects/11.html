@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(to right, rgb(236, 221, 221), white);
+            opacity: 0.9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: rgb(138, 132, 132);
+            height: 20vh;
+            position: sticky;
+            top: 0;
+            background: #494346;
+            padding: 2.5rem;
+            text-align: center;
+            font-weight: bold;
+            color: #fff;
+            /* z-index: 10; */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            /* font-size: 0.8rem; */
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        nav h2 {
+            width: 400px;
+            font-size: 20px;
+            /* margin-left: 100px; */
+            /* margin-top: 2px; */
+            /* margin-right: 100px; */
+            display: flex;
+        }
+
+        nav h1 {
+            margin-top: 35px;
+            margin-right: 100px;
+            align-items: center;
+            align-content: center;
+            width: 500px;
+            /* margin-left: px; */
+        }
+/* nav p {
+    margin-top: 300px;
+
+} */
+        .first-section {
+            width: 50%;
+            height: 15vh;
+            background: rgb(153, 146, 146);
+            margin-top: 50px;
+            margin-left: 300px;
+            justify-content: space-evenly;
+            position: static;
+            top: 0;
+            left: 0;
+            align-items: center;
+        }
+
+        .first-section h1 {
+            margin-left: 200px;
+            font-size: 22px;
+            /* margin-top: 100px; */
+
+            margin: 20px;
+            margin-left: 300px;
+        }
+
+        .first-section p {
+            margin-left: 100px;
+
+        }
+
+        /* .first {
+        width: auto;
+        height: auto;
+        background: white;
+        position: static;
+       } */
+        /* .container {
+            border: 10px solid red;
+            width: 1300px;
+            height: 1500px;
+        }
+
+        .container div {
+
+            border: 2px solid forestgreen;
+            width: 150px;
+            height: 150px;
+
+        } */
+
+
+        /* Positions */
+
+
+        /* static (default)*/
+        /* 1) relative position - align according to the original place */
+        /* .box1{
+   background-color: brown;
+   position: relative;
+   top: 100px;
+   left: 200px;
+} */
+        /* 2) Absolute - position itself according nearest body or (viewport) */
+        /* .box2{
+   background-color:cadetblue;
+   position: absolute;
+   top: 30px;
+   left: 300px;
+} */
+        /* 3) fixed - fix to the screen(stuck) relative to the viewport */
+        .fixed {
+            background-color: rgb(128, 129, 126);
+            position: fixed;
+            /* top: 500px;
+   left: 1000px; */
+            width: 250px;
+            height: 150px;
+            margin-left: 1000px;
+            margin-top: 130px;
+            /* bottom: 100px; */
+            margin-bottom: 200px;
+            border: 2px solid black;
+            box-shadow: 2px 4px 20px black;
+            /* border: 10px solid black; */
+            border-radius: 20px;
+
+        }
+
+        .fixed h1 {
+            color: black;
+            font-size: 20px;
+            margin-top: 50px;
+            margin-left: 50px;
+        }
+
+        /* 4) Stickty  -same as fixed but having difference*/
+        /* having bahavior of relative position */
+        /* having behavior of fixed postion */
+        /* body .box4{
+   position: sticky;
+    top: 0;
+    background: #494346;
+    padding: 2.5rem;
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    z-index: 10; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    font-size: 0.8rem;
+     letter-spacing: 0.5rem; 
+    width: 300px;
+    height: 10vh;
+    margin-left: 460px;
+} */
+
+
+
+
+        /* --------------------------------------------------- */
+        /* 
+.box1{
+   background-color: brown;
+   position: relative;
+   top: 300px;
+   left: 150px;
+    z-index: 1;
+}
+.box2{
+   background-color:cadetblue;
+   position: relative;
+   top: 130px;
+   left: 300px;
+    z-index: 5  ;
+}
+.box3{
+   background-color:chartreuse;
+   position: relative;
+   top: 100px;
+   left: 200px;
+   z-index: 5  ;
+} */
+
+        /* .box4{
+   background-color:cornflowerblue;
+   position: relative;
+   top: -90px;
+   left: 240px;
+   width: 100px !important;
+   height: 100px !important;
+  
+} */
+
+        footer {
+    /* margin: 500px; */
+    justify-content: flex-end;
+    background: black;
+    color: white;
+    align-items: flex-end;
+    height: 10vh;
+}
+        aside {
+            width: 200px;
+            background: rgb(129, 127, 127);
+            margin-top: 100px;
+            height: 50vh;
+            margin-left: 30px;
+            position: fixed;
+            border: 2px solid black;
+            border-radius: 20px;
+            box-shadow: 2px 4px 20px black;
+        }
+
+        aside h2 {
+            /* top: 20px;
+    left: 20px; */
+            justify-content: center;
+            align-items: center;
+            margin-left: 30px;
+            margin-top: 50px;
+
+        }
+
+        aside p {
+            margin-left: 30px;
+
+        }
+        .boxes {
+            /* background: white; */
+            /* box-shadow: 2px 4px 2px black; */
+width: 700px;
+height: 300px;
+margin-top: 800px;
+/* display: flex; */
+/* justify-content: space-evenly; */
+margin-left: 300px;
+align-items: center;
+
+        }
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 20px;
+        }
+        .box1 {
+            width: 200px;
+          height: 100px;
+          /* border: 1px solid black; */
+          box-shadow: 2px 4px 20px gray;
+          border-radius: 20px;
+        }
+        .box2 {
+            width: 200px;
+          height: 100px;
+          /* border: 1px solid black; */
+          box-shadow: 2px 4px 20px gray;
+          border-radius: 20px;
+        }
+        .box3 {
+            width: 200px;
+          height: 100px;
+          /* border: 1px solid black; */
+          box-shadow: 2px 4px 20px gray;
+          border-radius: 20px;
+        }
+        .box4 {
+            width: 200px;
+          height: 100px;
+          /* border: 1px solid black; */
+          box-shadow: 2px 4px 20px gray;
+          border-radius: 20px;
+           
+        }
+        .box5 {
+            width: 200px;
+          height: 100px;
+          /* border: 1px solid black; */
+          box-shadow: 2px 4px 20px gray;
+          border-radius: 20px;
+        }
+        .box6 {
+            width: 200px;
+          height: 100px;
+          /* border: 1px solid black; */
+          box-shadow: 2px 4px 20px gray;
+          border-radius: 20px;
+        }
+       .box1 h3 {
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+       .box2 h3 {
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+       .box3 h3 {
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+       .box4 h3 {
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+       .box5 h3 {
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+       .box6 h3 {
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+        footer h1 {
+            font-size: 20px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            margin-left: 400px;
+            margin-top: 20rem;
+            /* margin: 100px 100px; */
+        }
+        .box123 {
+            margin-left: 450px;
+            margin-top: 30px;
+            position: absolute;
+            width: 400px;
+            height: 15vh;
+            border: 2px solid gray;
+            box-shadow: 2px 4px 20px ;
+        }
+        .box123 h1 {
+            margin-left: 20px;
+            
+        }
+        .box123 p {
+            margin-left: 20px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h2>created by : MUHAMMAD AHMED</h2>
+            <h1>CSS-POSITION-PROPERTIES </h1>
+            <p style="margin-top: 100px;">Web Developer | Designer </p>
+        </nav>
+    </header>
+    <aside>                                 
+        <h2>SIDEBAR</h2><br>
+        <p>assigment <br> css properties <br> SMIT <br> WMA-BATCH-8
+        </p>
+    </aside>
+    <div class="box123">
+        <h1>Sticky Box</h1>
+        <p>the box sticks to the top while scrolling inside content </p>
+    </div>
+    <div class="fixed">
+        <h1> MUHAMMAD AHMED <br> Web Developer </h1>
+    </div>
+<div class="boxes">
+    <div class="container">
+    <div class="box1"><h3>CSS-assigment-1</h3></div>
+    <div class="box2"><h3>CSS-assigment-2</h3></div>
+    <div class="box3"><h3>CSS-assigment-3</h3></div>
+    </div>
+    <div class="container">
+    <div class="box4"><h3>CSS-assigment-4</h3></div>
+    <div class="box5"><h3>CSS-assigment-5</h3></div>
+    <div class="box6"><h3>CSS-assigment-6</h3></div>
+    </div>
+</div>
+    <footer>
+ <h1>&copy; 2025 CSS Posiion properties all right reserved </h1>
+    </footer>
+</body>
+
+</html>

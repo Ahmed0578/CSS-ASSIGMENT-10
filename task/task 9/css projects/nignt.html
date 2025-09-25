@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Combinators Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+    }
+
+    h1, h2 {
+      color: #333;
+    }
+
+    /* 1. Descendant Combinator */
+    div p {
+      color: red;
+    }
+
+    /* 2. Child Combinator */
+    ul > li {
+      color: green;
+      font-weight: bold;
+    }
+
+    /* 3. Adjacent Sibling Combinator */
+    h2 + p {
+      font-style: italic;
+      color: purple;
+    }
+
+    /* 4. General Sibling Combinator */
+    h2 ~ p {
+      font-size: 18px;
+      color: blue;
+    }
+
+    .section {
+      margin-bottom: 30px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      background-color: #fff;
+    }
+
+    code {
+      background: #eee;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Combinators</h1>
+
+  <div class="section">
+    <h2>1. Descendant Combinator (<code>A B</code>)</h2>
+    <div>
+      <p>This paragraph is a descendant of a div (styled in red).</p>
+      <section>
+        <p>This paragraph is deeper inside the div (still red).</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2. Child Combinator (<code>A &gt; B</code>)</h2>
+    <ul>
+      <li>This list item is a direct child of the UL (green & bold).</li>
+      <li>This one too.</li>
+      <div>
+        <li>This is NOT a direct child (won’t be styled).</li>
+      </div>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>3. Adjacent Sibling Combinator (<code>A + B</code>)</h2>
+    <p>This paragraph comes right after h2 (styled italic and purple).</p>
+    <p>This one won’t be affected by <code>+</code> combinator.</p>
+  </div>
+
+  <div class="section">
+    <h2>4. General Sibling Combinator (<code>A ~ B</code>)</h2>
+    <p>All sibling paragraphs after h2 are blue and 18px.</p>
+    <p>Yes, even this one!</p>
+  </div>
+
+</body>
+</html>
+<br><br><br><br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Combinators Tutorial</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      padding: 30px;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 36px;
+      color: #222;
+    }
+
+    .section {
+      background-color: #ffffff;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .section h2 {
+      color: #0066cc;
+      margin-bottom: 15px;
+    }
+
+    .section code {
+      background: #eee;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.95em;
+    }
+
+    ul > li {
+      color: green;
+      font-weight: bold;
+    }
+
+    div p {
+      color: red;
+    }
+
+    h2 + p {
+      color: purple;
+      font-style: italic;
+    }
+
+    h2 ~ p {
+      color: blue;
+      font-size: 18px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CSS Combinators Tutorial</h1>
+    <p>Understand how to style elements based on their relationships in HTML</p>
+  </header>
+
+  <!-- Descendant Combinator -->
+  <div class="section">
+    <h2>1. Descendant Combinator (<code>A B</code>)</h2>
+    <p>This paragraph is NOT affected (outside div).</p>
+    <div>
+      <p>This paragraph is inside a div — styled in red.</p>
+      <section>
+        <p>This is deeply nested inside the div — still red.</p>
+      </section>
+    </div>
+  </div>
+
+  <!-- Child Combinator -->
+  <div class="section">
+    <h2>2. Child Combinator (<code>A &gt; B</code>)</h2>
+    <ul>
+      <li>This li is a direct child of ul — green and bold.</li>
+      <li>This one too.</li>
+      <div>
+        <li>This li is inside a div, not directly under ul — not affected.</li>
+      </div>
+    </ul>
+  </div>
+
+  <!-- Adjacent Sibling Combinator -->
+  <div class="section">
+    <h2>3. Adjacent Sibling Combinator (<code>A + B</code>)</h2>
+    <p>This paragraph is immediately after h2 — italic and purple.</p>
+    <p>This one is not adjacent — not affected.</p>
+  </div>
+
+  <!-- General Sibling Combinator -->
+  <div class="section">
+    <h2>4. General Sibling Combinator (<code>A ~ B</code>)</h2>
+    <p>All paragraphs after h2 (siblings) are blue and 18px font.</p>
+    <p>This one too — styled by general sibling selector.</p>
+  </div>
+
+  <!-- <footer>
+    &copy; 2025 CSS Combinators Demo. All rights reserved.
+  </footer> -->
+
+</body>
+</html>
+
